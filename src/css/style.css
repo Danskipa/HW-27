@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+}
+.side-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 40px;
+  height: 100%;
+  background: #444;
+  overflow: hidden;
+}
+.menu-label {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: rotate(-90deg);
+  color: white;
+  white-space: nowrap;
+  right: 0;
+}
+.menu-list {
+  list-style: none;
+  padding: 60px 10px 0 10px;
+  margin: 0;
+  opacity: 0;
+}
+.menu-item {
+  margin: 15px 0;
+  position: relative;
+}
+.menu-item a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  padding-left: 25px;
+  display: inline-block;
+}
+.menu-item a:hover {
+  color: orange;
+}
+.menu-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%) rotate(45deg);
+  width: 10px;
+  height: 10px;
+  background: orange;
+}
+.side-menu:hover {
+  width: 200px;
+}
+.side-menu:hover .menu-label {
+  display: none;
+}
+.side-menu:hover ul {
+  opacity: 1;
+}
